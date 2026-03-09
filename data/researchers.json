@@ -1,0 +1,25 @@
+{
+    "researchers": [
+      {
+        "id": "1",
+        "fullName": "Иван Иванов",
+        "age": 35,
+        "isLead": true,
+        "hireDate": "2020-05-10T10:00:00Z",
+        "specialties": [
+          "Биохимия",
+          "Генетика"
+        ]
+      },
+      {
+        "id": "2",
+        "fullName": "Анна Смирнова",
+        "age": 28,
+        "isLead": false,
+        "hireDate": "2023-01-15T09:00:00Z",
+        "specialties": [
+          "Микробиология"
+        ]
+      }
+    ]
+  }

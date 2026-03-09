@@ -1,0 +1,25 @@
+{
+    "experiments": [
+      {
+        "id": "1",
+        "title": "Синтез полимеров",
+        "budget": 500000,
+        "isActive": true,
+        "startDate": "2024-02-20T08:30:00Z",
+        "equipmentUsed": [
+          "Центрифуга",
+          "Спектрометр"
+        ]
+      },
+      {
+        "id": "2",
+        "title": "Анализ ДНК",
+        "budget": 120000,
+        "isActive": false,
+        "startDate": "2023-11-01T11:00:00Z",
+        "equipmentUsed": [
+          "Секвенатор"
+        ]
+      }
+    ]
+  }
